@@ -1,17 +1,20 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <title>JS学習スタート</title>
-</head>
-<body>
-    <h1>多機能カウンター</h1>
-    <h2 id="counterText">0</h2>
-    <button id="plusButton">＋増やす</button>
-    <button id="minusButton">-1減らす</button>
-    <button id="resetButton">リセット</button>
-    <button id="doubleButton">2倍にする</button>
-    <!-- ここでJSファイルを読み込みます -->
+<h1>シフト給与計算ツール</h1>
+    
+    <p>
+        時給（円）: <br>
+        <input type="number" id="hourlyWage" value="1000">
+    </p>
+    <p>
+        1日の平均勤務時間（時間）: <br>
+        <input type="number" id="dailyHours" value="5">
+    </p>
+    <p>
+        今月の勤務日数（日）: <br>
+        <input type="number" id="workDays" value="10">
+    </p>
+
+    <button id="calcButton">給与を計算する</button>
+
+    <h2>今月の見込み給与: <span id="resultText">0</span> 円</h2>
+
     <script src="script.js"></script>
-</body>
-</html>
