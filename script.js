@@ -6,13 +6,24 @@ const resultText = document.getElementById('resultText');
 calcButton.addEventListener('click', function() {
     
     // 3つの入力欄から、現在入力されている数字（value）を取得する
-    const wage = document.getElementById('hourlyWage').value;
-    const hours = document.getElementById('dailyHours').value;
-    const days = document.getElementById('workDays').value;
+    const dry = document.getElementById('dryWeight').value;
+    const wet = document.getElementById('wetWeight').value;
 
-    // 掛け算をして給与を計算する（プログラミングでは掛け算に * を使います）
-    const totalSalary = wage * hours * days;
+    // 掛け算をして膨潤率を計算する
+    const sa = wet - dry;
+    const wa = sa / dry;
+    const total = wa * 100;
 
     // 計算結果を画面の文字（textContent）として表示する
-    resultText.textContent = totalSalary;
+    if(total >= 20){
+        resultText.style.color='blue'
+        resultText.textContent = total+"%（基準値クリア）";
+    }
+        else if(0 <= total > 20){
+            resultText.style.color='black'
+            resultText.textContent = total+"%";
+        }
+        else{
+            alert('入力値に誤りがあります（膨潤後が乾燥時を下回っています');
+        }
 });

@@ -1,20 +1,16 @@
-<h1>シフト給与計算ツール</h1>
+<h1>素材の膨潤特性チェック</h1>
     
     <p>
-        時給（円）: <br>
-        <input type="number" id="hourlyWage" value="1000">
+        乾燥時の重量 (g): <br>
+        <input type="number" id="dryWeight">
     </p>
     <p>
-        1日の平均勤務時間（時間）: <br>
-        <input type="number" id="dailyHours" value="5">
-    </p>
-    <p>
-        今月の勤務日数（日）: <br>
-        <input type="number" id="workDays" value="10">
+        膨潤後の重量 (g): <br>
+        <input type="number" id="wetWeight">
     </p>
 
-    <button id="calcButton">給与を計算する</button>
+    <button id="calcButton">膨潤率を計算</button>
 
-    <h2>今月の見込み給与: <span id="resultText">0</span> 円</h2>
+    <h2>計算結果: <span id="resultText">未測定</span></h2>
 
     <script src="script.js"></script>
