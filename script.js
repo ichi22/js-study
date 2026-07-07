@@ -19,14 +19,18 @@ button2.addEventListener('click',function(){
     count = count - 1;
     console.log(count);
     counterText.textContent = count
-    if(count < 1)
+    if(count < 0)
         count = 0
-    
+        counterText.textContent = count
+    if(count < 10){
+    counterText.style.color='black'
+}
 });
 button3.addEventListener('click',function(){
     count = 0;
     console.log(count);
     counterText.textContent = count
+    counterText.style.color = 'black'
 });
 if(count > 9){
     counterText.style.color='red'
